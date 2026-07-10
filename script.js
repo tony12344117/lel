@@ -1,4 +1,4 @@
-const WORKER_URL = 'https://YOUR_WORKER.workers.dev'; // ← 나중에 바꿀 곳
+const WORKER_URL = 'lel.justiceasra.workers.dev'; // ← 나중에 바꿀 곳
 
 const chatBox = document.getElementById('chat-box');
 const userInput = document.getElementById('user-input');
